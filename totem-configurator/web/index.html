@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOTEM configurator</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header class="topbar">
+    <h1>TOTEM</h1>
+    <div class="draft-state">
+      <span id="save-state" role="status">Loading</span>
+      <button type="button" id="undo" class="quiet" disabled>Undo</button>
+    </div>
+    <form id="build-form" class="build-form" novalidate>
+      <label for="version-name">Version name</label>
+      <input id="version-name" type="text" maxlength="32" autocomplete="off" spellcheck="false">
+      <button type="submit" id="build-button" class="primary" disabled>Build firmware</button>
+    </form>
+    <p id="build-hint" class="build-hint" role="status"></p>
+    <details id="checks" class="checks" hidden>
+      <summary id="checks-summary"></summary>
+      <ul id="checks-list"></ul>
+    </details>
+  </header>
+
+  <div id="banner" class="banner" role="alert" hidden></div>
+
+  <main class="workspace">
+    <aside class="panel" aria-label="Adjustable values">
+      <div class="tabs" id="panel-tabs" role="tablist" aria-label="Settings"></div>
+      <div id="panel-body" class="panel-body" role="tabpanel"></div>
+    </aside>
+    <section class="stage" aria-label="Keyboard layers">
+      <div class="tabs" id="view-tabs" role="tablist" aria-label="Views"></div>
+      <div id="stage-body" class="stage-body" role="tabpanel"></div>
+    </section>
+  </main>
+
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-text"></p>
+    <div class="dialog-actions">
+      <button type="button" id="confirm-cancel">Cancel</button>
+      <button type="button" id="confirm-ok" class="primary"></button>
+    </div>
+  </dialog>
+
+  <dialog id="flash-dialog" aria-labelledby="flash-title"></dialog>
+
+  <script src="layout.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

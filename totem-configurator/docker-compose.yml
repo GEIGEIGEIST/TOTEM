@@ -1,0 +1,27 @@
+# docker compose up -d --build
+# There is NO authentication: only expose this to people allowed to reflash the keyboard.
+services:
+  totem-configurator:
+    build: .
+    restart: unless-stopped
+    init: true
+    ports:
+      # This machine only by default. For your LAN: TOTEM_BIND=192.168.1.10
+      - "${TOTEM_BIND:-127.0.0.1}:8737:8737"
+    environment:
+      # Names or IPs you type in the browser besides localhost, comma separated.
+      TOTEM_ALLOWED_HOSTS: "${TOTEM_ALLOWED_HOSTS:-}"
+    volumes:
+      - totem-data:/data
+      - totem-workspace:/workspace
+      # Flashing from a Linux server (keyboard plugged into the server, drive mounted
+      # by the host under /media). Uncomment; not for Docker Desktop on macOS.
+      # - type: bind
+      #   source: /media
+      #   target: /media
+      #   bind:
+      #     propagation: rslave
+
+volumes:
+  totem-data:
+  totem-workspace:

@@ -1,0 +1,953 @@
+{
+ "groups": [
+  {
+   "name": "Letters",
+   "keys": [
+    {
+     "code": "A",
+     "label": "A",
+     "name": "A"
+    },
+    {
+     "code": "B",
+     "label": "B",
+     "name": "B"
+    },
+    {
+     "code": "C",
+     "label": "C",
+     "name": "C"
+    },
+    {
+     "code": "D",
+     "label": "D",
+     "name": "D"
+    },
+    {
+     "code": "E",
+     "label": "E",
+     "name": "E"
+    },
+    {
+     "code": "F",
+     "label": "F",
+     "name": "F"
+    },
+    {
+     "code": "G",
+     "label": "G",
+     "name": "G"
+    },
+    {
+     "code": "H",
+     "label": "H",
+     "name": "H"
+    },
+    {
+     "code": "I",
+     "label": "I",
+     "name": "I"
+    },
+    {
+     "code": "J",
+     "label": "J",
+     "name": "J"
+    },
+    {
+     "code": "K",
+     "label": "K",
+     "name": "K"
+    },
+    {
+     "code": "L",
+     "label": "L",
+     "name": "L"
+    },
+    {
+     "code": "M",
+     "label": "M",
+     "name": "M"
+    },
+    {
+     "code": "N",
+     "label": "N",
+     "name": "N"
+    },
+    {
+     "code": "O",
+     "label": "O",
+     "name": "O"
+    },
+    {
+     "code": "P",
+     "label": "P",
+     "name": "P"
+    },
+    {
+     "code": "Q",
+     "label": "Q",
+     "name": "Q"
+    },
+    {
+     "code": "R",
+     "label": "R",
+     "name": "R"
+    },
+    {
+     "code": "S",
+     "label": "S",
+     "name": "S"
+    },
+    {
+     "code": "T",
+     "label": "T",
+     "name": "T"
+    },
+    {
+     "code": "U",
+     "label": "U",
+     "name": "U"
+    },
+    {
+     "code": "V",
+     "label": "V",
+     "name": "V"
+    },
+    {
+     "code": "W",
+     "label": "W",
+     "name": "W"
+    },
+    {
+     "code": "X",
+     "label": "X",
+     "name": "X"
+    },
+    {
+     "code": "Y",
+     "label": "Y",
+     "name": "Y"
+    },
+    {
+     "code": "Z",
+     "label": "Z",
+     "name": "Z"
+    }
+   ]
+  },
+  {
+   "name": "Numbers",
+   "keys": [
+    {
+     "code": "N1",
+     "label": "1",
+     "name": "Number 1"
+    },
+    {
+     "code": "N2",
+     "label": "2",
+     "name": "Number 2"
+    },
+    {
+     "code": "N3",
+     "label": "3",
+     "name": "Number 3"
+    },
+    {
+     "code": "N4",
+     "label": "4",
+     "name": "Number 4"
+    },
+    {
+     "code": "N5",
+     "label": "5",
+     "name": "Number 5"
+    },
+    {
+     "code": "N6",
+     "label": "6",
+     "name": "Number 6"
+    },
+    {
+     "code": "N7",
+     "label": "7",
+     "name": "Number 7"
+    },
+    {
+     "code": "N8",
+     "label": "8",
+     "name": "Number 8"
+    },
+    {
+     "code": "N9",
+     "label": "9",
+     "name": "Number 9"
+    },
+    {
+     "code": "N0",
+     "label": "0",
+     "name": "Number 0"
+    }
+   ]
+  },
+  {
+   "name": "Symbols",
+   "keys": [
+    {
+     "code": "EXCL",
+     "label": "!",
+     "name": "Exclamation mark"
+    },
+    {
+     "code": "AT",
+     "label": "@",
+     "name": "At sign"
+    },
+    {
+     "code": "HASH",
+     "label": "#",
+     "name": "Hash"
+    },
+    {
+     "code": "DLLR",
+     "label": "$",
+     "name": "Dollar"
+    },
+    {
+     "code": "PRCNT",
+     "label": "%",
+     "name": "Percent"
+    },
+    {
+     "code": "CARET",
+     "label": "^",
+     "name": "Caret"
+    },
+    {
+     "code": "AMPS",
+     "label": "&",
+     "name": "Ampersand"
+    },
+    {
+     "code": "STAR",
+     "label": "*",
+     "name": "Asterisk"
+    },
+    {
+     "code": "LPAR",
+     "label": "(",
+     "name": "Left parenthesis"
+    },
+    {
+     "code": "RPAR",
+     "label": ")",
+     "name": "Right parenthesis"
+    },
+    {
+     "code": "MINUS",
+     "label": "-",
+     "name": "Minus"
+    },
+    {
+     "code": "UNDER",
+     "label": "_",
+     "name": "Underscore"
+    },
+    {
+     "code": "EQUAL",
+     "label": "=",
+     "name": "Equals"
+    },
+    {
+     "code": "PLUS",
+     "label": "+",
+     "name": "Plus"
+    },
+    {
+     "code": "LBKT",
+     "label": "[",
+     "name": "Left bracket"
+    },
+    {
+     "code": "RBKT",
+     "label": "]",
+     "name": "Right bracket"
+    },
+    {
+     "code": "LBRC",
+     "label": "{",
+     "name": "Left brace"
+    },
+    {
+     "code": "RBRC",
+     "label": "}",
+     "name": "Right brace"
+    },
+    {
+     "code": "BSLH",
+     "label": "\\",
+     "name": "Backslash"
+    },
+    {
+     "code": "PIPE",
+     "label": "|",
+     "name": "Pipe"
+    },
+    {
+     "code": "SEMI",
+     "label": ";",
+     "name": "Semicolon"
+    },
+    {
+     "code": "COLON",
+     "label": ":",
+     "name": "Colon"
+    },
+    {
+     "code": "SQT",
+     "label": "'",
+     "name": "Single quote"
+    },
+    {
+     "code": "DQT",
+     "label": "\"",
+     "name": "Double quote"
+    },
+    {
+     "code": "GRAVE",
+     "label": "`",
+     "name": "Grave accent"
+    },
+    {
+     "code": "TILDE",
+     "label": "~",
+     "name": "Tilde"
+    },
+    {
+     "code": "COMMA",
+     "label": ",",
+     "name": "Comma"
+    },
+    {
+     "code": "DOT",
+     "label": ".",
+     "name": "Period"
+    },
+    {
+     "code": "FSLH",
+     "label": "/",
+     "name": "Slash"
+    },
+    {
+     "code": "QMARK",
+     "label": "?",
+     "name": "Question mark"
+    },
+    {
+     "code": "LT",
+     "label": "<",
+     "name": "Less than"
+    },
+    {
+     "code": "GT",
+     "label": ">",
+     "name": "Greater than"
+    }
+   ]
+  },
+  {
+   "name": "Editing",
+   "keys": [
+    {
+     "code": "SPACE",
+     "label": "Space",
+     "name": "Space"
+    },
+    {
+     "code": "RET",
+     "label": "Enter",
+     "name": "Enter / Return"
+    },
+    {
+     "code": "TAB",
+     "label": "Tab",
+     "name": "Tab"
+    },
+    {
+     "code": "ESC",
+     "label": "Esc",
+     "name": "Escape"
+    },
+    {
+     "code": "BSPC",
+     "label": "Bksp",
+     "name": "Backspace"
+    },
+    {
+     "code": "DEL",
+     "label": "Del",
+     "name": "Forward delete"
+    },
+    {
+     "code": "INS",
+     "label": "Ins",
+     "name": "Insert"
+    },
+    {
+     "code": "CAPS",
+     "label": "Caps",
+     "name": "Caps Lock"
+    }
+   ]
+  },
+  {
+   "name": "Navigation",
+   "keys": [
+    {
+     "code": "LEFT",
+     "label": "←",
+     "name": "Left arrow"
+    },
+    {
+     "code": "DOWN",
+     "label": "↓",
+     "name": "Down arrow"
+    },
+    {
+     "code": "UP",
+     "label": "↑",
+     "name": "Up arrow"
+    },
+    {
+     "code": "RIGHT",
+     "label": "→",
+     "name": "Right arrow"
+    },
+    {
+     "code": "HOME",
+     "label": "Home",
+     "name": "Home"
+    },
+    {
+     "code": "END",
+     "label": "End",
+     "name": "End"
+    },
+    {
+     "code": "PG_UP",
+     "label": "PgUp",
+     "name": "Page Up"
+    },
+    {
+     "code": "PG_DN",
+     "label": "PgDn",
+     "name": "Page Down"
+    }
+   ]
+  },
+  {
+   "name": "Modifiers",
+   "keys": [
+    {
+     "code": "LSHFT",
+     "label": "Shift",
+     "name": "Left Shift"
+    },
+    {
+     "code": "LCTRL",
+     "label": "Ctrl",
+     "name": "Left Control"
+    },
+    {
+     "code": "LALT",
+     "label": "Alt",
+     "name": "Left Alt / Option"
+    },
+    {
+     "code": "LGUI",
+     "label": "Cmd",
+     "name": "Left Command / Windows"
+    },
+    {
+     "code": "RSHFT",
+     "label": "R Shift",
+     "name": "Right Shift"
+    },
+    {
+     "code": "RCTRL",
+     "label": "R Ctrl",
+     "name": "Right Control"
+    },
+    {
+     "code": "RALT",
+     "label": "R Alt",
+     "name": "Right Alt / AltGr / Option"
+    },
+    {
+     "code": "RGUI",
+     "label": "R Cmd",
+     "name": "Right Command / Windows"
+    }
+   ]
+  },
+  {
+   "name": "Function",
+   "keys": [
+    {
+     "code": "F1",
+     "label": "F1",
+     "name": "F1"
+    },
+    {
+     "code": "F2",
+     "label": "F2",
+     "name": "F2"
+    },
+    {
+     "code": "F3",
+     "label": "F3",
+     "name": "F3"
+    },
+    {
+     "code": "F4",
+     "label": "F4",
+     "name": "F4"
+    },
+    {
+     "code": "F5",
+     "label": "F5",
+     "name": "F5"
+    },
+    {
+     "code": "F6",
+     "label": "F6",
+     "name": "F6"
+    },
+    {
+     "code": "F7",
+     "label": "F7",
+     "name": "F7"
+    },
+    {
+     "code": "F8",
+     "label": "F8",
+     "name": "F8"
+    },
+    {
+     "code": "F9",
+     "label": "F9",
+     "name": "F9"
+    },
+    {
+     "code": "F10",
+     "label": "F10",
+     "name": "F10"
+    },
+    {
+     "code": "F11",
+     "label": "F11",
+     "name": "F11"
+    },
+    {
+     "code": "F12",
+     "label": "F12",
+     "name": "F12"
+    },
+    {
+     "code": "F13",
+     "label": "F13",
+     "name": "F13"
+    },
+    {
+     "code": "F14",
+     "label": "F14",
+     "name": "F14"
+    },
+    {
+     "code": "F15",
+     "label": "F15",
+     "name": "F15"
+    },
+    {
+     "code": "F16",
+     "label": "F16",
+     "name": "F16"
+    },
+    {
+     "code": "F17",
+     "label": "F17",
+     "name": "F17"
+    },
+    {
+     "code": "F18",
+     "label": "F18",
+     "name": "F18"
+    },
+    {
+     "code": "F19",
+     "label": "F19",
+     "name": "F19"
+    },
+    {
+     "code": "F20",
+     "label": "F20",
+     "name": "F20"
+    },
+    {
+     "code": "F21",
+     "label": "F21",
+     "name": "F21"
+    },
+    {
+     "code": "F22",
+     "label": "F22",
+     "name": "F22"
+    },
+    {
+     "code": "F23",
+     "label": "F23",
+     "name": "F23"
+    },
+    {
+     "code": "F24",
+     "label": "F24",
+     "name": "F24"
+    }
+   ]
+  },
+  {
+   "name": "Numpad",
+   "keys": [
+    {
+     "code": "KP_N0",
+     "label": "Num 0",
+     "name": "Keypad 0"
+    },
+    {
+     "code": "KP_N1",
+     "label": "Num 1",
+     "name": "Keypad 1"
+    },
+    {
+     "code": "KP_N2",
+     "label": "Num 2",
+     "name": "Keypad 2"
+    },
+    {
+     "code": "KP_N3",
+     "label": "Num 3",
+     "name": "Keypad 3"
+    },
+    {
+     "code": "KP_N4",
+     "label": "Num 4",
+     "name": "Keypad 4"
+    },
+    {
+     "code": "KP_N5",
+     "label": "Num 5",
+     "name": "Keypad 5"
+    },
+    {
+     "code": "KP_N6",
+     "label": "Num 6",
+     "name": "Keypad 6"
+    },
+    {
+     "code": "KP_N7",
+     "label": "Num 7",
+     "name": "Keypad 7"
+    },
+    {
+     "code": "KP_N8",
+     "label": "Num 8",
+     "name": "Keypad 8"
+    },
+    {
+     "code": "KP_N9",
+     "label": "Num 9",
+     "name": "Keypad 9"
+    },
+    {
+     "code": "KP_PLUS",
+     "label": "Num +",
+     "name": "Keypad plus"
+    },
+    {
+     "code": "KP_MINUS",
+     "label": "Num -",
+     "name": "Keypad minus"
+    },
+    {
+     "code": "KP_MULTIPLY",
+     "label": "Num *",
+     "name": "Keypad multiply"
+    },
+    {
+     "code": "KP_DIVIDE",
+     "label": "Num /",
+     "name": "Keypad divide"
+    },
+    {
+     "code": "KP_DOT",
+     "label": "Num .",
+     "name": "Keypad decimal point"
+    },
+    {
+     "code": "KP_ENTER",
+     "label": "Num Ent",
+     "name": "Keypad Enter"
+    },
+    {
+     "code": "KP_EQUAL",
+     "label": "Num =",
+     "name": "Keypad equals"
+    },
+    {
+     "code": "KP_NUM",
+     "label": "NumLk",
+     "name": "Num Lock"
+    }
+   ]
+  },
+  {
+   "name": "Media",
+   "keys": [
+    {
+     "code": "C_PP",
+     "label": "Play",
+     "name": "Play / Pause"
+    },
+    {
+     "code": "C_NEXT",
+     "label": "Next",
+     "name": "Next track"
+    },
+    {
+     "code": "C_PREV",
+     "label": "Prev",
+     "name": "Previous track"
+    },
+    {
+     "code": "C_STOP",
+     "label": "Stop",
+     "name": "Stop playback"
+    },
+    {
+     "code": "C_VOL_UP",
+     "label": "Vol +",
+     "name": "Volume up"
+    },
+    {
+     "code": "C_VOL_DN",
+     "label": "Vol -",
+     "name": "Volume down"
+    },
+    {
+     "code": "C_MUTE",
+     "label": "Mute",
+     "name": "Mute"
+    },
+    {
+     "code": "C_BRI_UP",
+     "label": "Bri +",
+     "name": "Brightness up"
+    },
+    {
+     "code": "C_BRI_DN",
+     "label": "Bri -",
+     "name": "Brightness down"
+    }
+   ]
+  },
+  {
+   "name": "System",
+   "keys": [
+    {
+     "code": "PSCRN",
+     "label": "PrtSc",
+     "name": "Print Screen"
+    },
+    {
+     "code": "SLCK",
+     "label": "ScrLk",
+     "name": "Scroll Lock"
+    },
+    {
+     "code": "PAUSE_BREAK",
+     "label": "Pause",
+     "name": "Pause / Break"
+    },
+    {
+     "code": "K_APP",
+     "label": "Menu",
+     "name": "Application menu"
+    },
+    {
+     "code": "C_PWR",
+     "label": "Power",
+     "name": "Power"
+    },
+    {
+     "code": "C_SLEEP",
+     "label": "Sleep",
+     "name": "Sleep"
+    }
+   ]
+  },
+  {
+   "name": "Shortcuts",
+   "keys": [
+    {
+     "code": "LG(C)",
+     "label": "⌘C",
+     "name": "Copy (Command+C)"
+    },
+    {
+     "code": "LG(V)",
+     "label": "⌘V",
+     "name": "Paste (Command+V)"
+    },
+    {
+     "code": "LG(X)",
+     "label": "⌘X",
+     "name": "Cut (Command+X)"
+    },
+    {
+     "code": "LG(Z)",
+     "label": "⌘Z",
+     "name": "Undo (Command+Z)"
+    },
+    {
+     "code": "LG(A)",
+     "label": "⌘A",
+     "name": "Select all (Command+A)"
+    },
+    {
+     "code": "LG(S)",
+     "label": "⌘S",
+     "name": "Save (Command+S)"
+    },
+    {
+     "code": "LC(C)",
+     "label": "^C",
+     "name": "Copy (Control+C)"
+    },
+    {
+     "code": "LC(V)",
+     "label": "^V",
+     "name": "Paste (Control+V)"
+    },
+    {
+     "code": "LC(X)",
+     "label": "^X",
+     "name": "Cut (Control+X)"
+    },
+    {
+     "code": "LC(Z)",
+     "label": "^Z",
+     "name": "Undo (Control+Z)"
+    },
+    {
+     "code": "LC(A)",
+     "label": "^A",
+     "name": "Select all (Control+A)"
+    },
+    {
+     "code": "LC(S)",
+     "label": "^S",
+     "name": "Save (Control+S)"
+    },
+    {
+     "code": "LG(LS(Z))",
+     "label": "⌘⇧Z",
+     "name": "Redo (Command+Shift+Z)"
+    }
+   ]
+  },
+  {
+   "name": "Right Alt combinations",
+   "keys": [
+    {
+     "code": "RA(A)",
+     "label": "Ä",
+     "name": "Right Alt+A (ä on US-International)"
+    },
+    {
+     "code": "RA(O)",
+     "label": "Ö",
+     "name": "Right Alt+O (ö on US-International)"
+    },
+    {
+     "code": "RA(U)",
+     "label": "Ü",
+     "name": "Right Alt+U (ü on US-International)"
+    },
+    {
+     "code": "RA(S)",
+     "label": "ß",
+     "name": "Right Alt+S (ß on US-International)"
+    },
+    {
+     "code": "RA(N4)",
+     "label": "AltGr 4",
+     "name": "Right Alt+4 (currency)"
+    },
+    {
+     "code": "RA(N5)",
+     "label": "€",
+     "name": "Right Alt+5 (€ on US-International)"
+    },
+    {
+     "code": "LS(RA(N4))",
+     "label": "AltGr⇧4",
+     "name": "Shift+Right Alt+4 (currency)"
+    },
+    {
+     "code": "RA(F18)",
+     "label": "AltGr F18",
+     "name": "Right Alt+F18 (for a computer shortcut)"
+    },
+    {
+     "code": "RA(F19)",
+     "label": "AltGr F19",
+     "name": "Right Alt+F19 (for a computer shortcut)"
+    }
+   ]
+  }
+ ],
+ "mods": [
+  {
+   "code": "LSHFT",
+   "label": "Shift"
+  },
+  {
+   "code": "LCTRL",
+   "label": "Ctrl"
+  },
+  {
+   "code": "LALT",
+   "label": "Alt"
+  },
+  {
+   "code": "LGUI",
+   "label": "Cmd"
+  },
+  {
+   "code": "RSHFT",
+   "label": "Right Shift"
+  },
+  {
+   "code": "RCTRL",
+   "label": "Right Ctrl"
+  },
+  {
+   "code": "RALT",
+   "label": "Right Alt"
+  },
+  {
+   "code": "RGUI",
+   "label": "Right Cmd"
+  }
+ ]
+}
